@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:nasdaq="http://nasdaq.com/reference/feeds/1.0">
+  <channel>
+    <title>Testfeed</title>
+    <item>
+      <title><![CDATA[Apple &amp; Microsoft steigen &#8211; <b>B&ouml;rse</b> freundlich]]></title>
+      <link>https://news.example.com/a?utm_source=rss&amp;id=7#top</link>
+      <description><![CDATA[GEHEIMER BESCHREIBUNGSTEXT]]></description>
+      <pubDate>Mon, 28 Dec 2026 18:30:00 +0100</pubDate>
+      <category>Aktien</category>
+      <nasdaq:tickers>AAPL,MSFT</nasdaq:tickers>
+    </item>
+    <item>
+      <title>Apple &amp; Microsoft steigen &#8211; Börse freundlich!</title>
+      <link>https://news.example.com/b</link>
+      <pubDate>Mon, 28 Dec 2026 18:40:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Nur mit http erreichbar</title>
+      <link>http://news.example.com/unsicher</link>
+      <pubDate>Mon, 28 Dec 2026 18:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Skript statt Link</title>
+      <link>javascript:alert(1)</link>
+      <pubDate>Mon, 28 Dec 2026 18:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Uralte Meldung</title>
+      <link>https://news.example.com/alt</link>
+      <pubDate>Mon, 14 Dec 2026 18:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Meldung aus der Zukunft</title>
+      <link>https://news.example.com/zukunft</link>
+      <pubDate>Mon, 04 Jan 2027 18:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Meldung ohne Datum</title>
+      <link>https://news.example.com/ohne-datum</link>
+    </item>
+    <item>
+      <title>Zweite gute Meldung über Siemens</title>
+      <link>https://news.example.com/c</link>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

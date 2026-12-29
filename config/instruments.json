@@ -1,0 +1,160 @@
+[
+  {
+    "isin": "IE000VAHT5T0",
+    "name": "Vanguard FTSE Global All-Cap UCITS ETF (Acc)",
+    "kind": "etf",
+    "provider": "alphavantage",
+    "symbol": "VGLA.DEX",
+    "currency": "EUR",
+    "ter": 0.07,
+    "exposure": "welt-all-cap"
+  },
+  {
+    "isin": "LU2300295123",
+    "name": "Amundi Prime Emerging Markets UCITS ETF",
+    "kind": "etf",
+    "provider": "alphavantage",
+    "symbol": "PRAM.DEX",
+    "currency": "EUR",
+    "ter": 0.1,
+    "exposure": "schwellenlaender"
+  },
+  {
+    "isin": "IE00B4L5Y983",
+    "name": "iShares Core MSCI World UCITS ETF (Acc)",
+    "kind": "etf",
+    "provider": "alphavantage",
+    "symbol": "EUNL.DEX",
+    "currency": "EUR",
+    "ter": 0.2,
+    "exposure": "industrielaender"
+  },
+  {
+    "isin": "IE00BK5BQT80",
+    "name": "Vanguard FTSE All-World UCITS ETF (Acc)",
+    "kind": "etf",
+    "provider": "alphavantage",
+    "symbol": "VWCE.DEX",
+    "currency": "EUR",
+    "ter": 0.14,
+    "exposure": "welt"
+  },
+  {
+    "isin": "IE00B3RBWM25",
+    "name": "Vanguard FTSE All-World UCITS ETF (Dist)",
+    "kind": "etf",
+    "provider": "alphavantage",
+    "symbol": "VGWL.DEX",
+    "currency": "EUR",
+    "ter": 0.14,
+    "exposure": "welt"
+  },
+  {
+    "isin": "IE00B6R52259",
+    "name": "iShares MSCI ACWI UCITS ETF (Acc)",
+    "kind": "etf",
+    "provider": "alphavantage",
+    "symbol": "IUSQ.DEX",
+    "currency": "EUR",
+    "ter": 0.2,
+    "exposure": "welt"
+  },
+  {
+    "isin": "IE00B5BMR087",
+    "name": "iShares Core S&P 500 UCITS ETF (Acc)",
+    "kind": "etf",
+    "provider": "alphavantage",
+    "symbol": "SXR8.DEX",
+    "currency": "EUR",
+    "ter": 0.07,
+    "exposure": "usa"
+  },
+  {
+    "isin": "IE00BFMXXD54",
+    "name": "Vanguard S&P 500 UCITS ETF (Acc)",
+    "kind": "etf",
+    "provider": "alphavantage",
+    "symbol": "VUAA.DEX",
+    "currency": "EUR",
+    "ter": 0.07,
+    "exposure": "usa"
+  },
+  {
+    "isin": "IE00B53SZB19",
+    "name": "iShares Nasdaq 100 UCITS ETF (Acc)",
+    "kind": "etf",
+    "provider": "alphavantage",
+    "symbol": "SXRV.DEX",
+    "currency": "EUR",
+    "ter": 0.3,
+    "exposure": "usa"
+  },
+  {
+    "isin": "LU0908500753",
+    "name": "Amundi Core Stoxx Europe 600 UCITS ETF (Acc)",
+    "kind": "etf",
+    "provider": "alphavantage",
+    "symbol": "LYP6.DEX",
+    "currency": "EUR",
+    "ter": 0.07,
+    "exposure": "europa"
+  },
+  {
+    "isin": "IE00BKM4GZ66",
+    "name": "iShares Core MSCI EM IMI UCITS ETF (Acc)",
+    "kind": "etf",
+    "provider": "alphavantage",
+    "symbol": "IS3N.DEX",
+    "currency": "EUR",
+    "ter": 0.18,
+    "exposure": "schwellenlaender"
+  },
+  {
+    "isin": "DE0008404005",
+    "name": "Allianz",
+    "kind": "stock",
+    "provider": "alphavantage",
+    "symbol": "ALV.DEX",
+    "currency": "EUR"
+  },
+  {
+    "isin": "DE0007236101",
+    "name": "Siemens",
+    "kind": "stock",
+    "provider": "alphavantage",
+    "symbol": "SIE.DEX",
+    "currency": "EUR"
+  },
+  {
+    "isin": "DE0007030009",
+    "name": "Rheinmetall",
+    "kind": "stock",
+    "provider": "alphavantage",
+    "symbol": "RHM.DEX",
+    "currency": "EUR"
+  },
+  {
+    "isin": "AT0000743059",
+    "name": "OMV",
+    "kind": "stock",
+    "provider": "alphavantage",
+    "symbol": "OMV.DEX",
+    "currency": "EUR"
+  },
+  {
+    "isin": "AT0000652011",
+    "name": "Erste Group Bank",
+    "kind": "stock",
+    "provider": "alphavantage",
+    "symbol": "EBO.DEX",
+    "currency": "EUR"
+  },
+  {
+    "isin": "US03703U1079",
+    "name": "Anthropic",
+    "kind": "stock",
+    "provider": "finnhub",
+    "symbol": "ANT",
+    "currency": "USD"
+  }
+]

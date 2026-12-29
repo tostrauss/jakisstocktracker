@@ -1,0 +1,58 @@
+{
+  "requiredHealthy": 3,
+  "feeds": [
+    {
+      "id": "finanzen-net",
+      "name": "finanzen.net",
+      "url": "https://www.finanzen.net/rss/news",
+      "homepage": "https://www.finanzen.net/",
+      "language": "de",
+      "role": "main",
+      "excludeTitlePatterns": [
+        "^\\W*(anzeige|werbung)\\b",
+        "\\b(gewinnspiel|webinar|depotübertrag|online-seminar)\\b"
+      ]
+    },
+    {
+      "id": "marketwatch",
+      "name": "MarketWatch",
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+      "homepage": "https://www.marketwatch.com/",
+      "language": "en",
+      "role": "main",
+      "excludeTitlePatterns": [
+        "^[‘“'\"](i|i['’]m|i['’]ve|my|we|we['’]re|he|she|they|our|it)\\b",
+        "\\b(my|our|his|her) (late )?(husband|wife|spouse|mother|father|mom|dad|parents?|brother|sister|siblings?|son|daughter|stepson|stepdaughter|boyfriend|girlfriend|partner|ex|in-laws?|friend|neighbor|boss|kids?|children)\\b",
+        "\\b(i['’]m|i am|we['’]re|we are) (\\d{2}|in (my|our)|retired|retiring|about to)\\b",
+        "\\b(should|can|do|did|will|am) (i|we)\\b",
+        "\\b(moneyist|tipping|etiquette|wedding|divorce|dating|inheritance|recipe|horoscope|celebrity|social security|medicare|401\\(k\\)|retirement|retirees?|vacation)\\b"
+      ]
+    },
+    {
+      "id": "nasdaq",
+      "name": "Nasdaq",
+      "url": "https://www.nasdaq.com/feed/rssoutbound?category=Stocks",
+      "homepage": "https://www.nasdaq.com/news-and-insights",
+      "language": "en",
+      "role": "main",
+      "excludeTitlePatterns": ["\\b(most active|ex-dividend reminder|options? (begin|now available))\\b"]
+    },
+    {
+      "id": "tagesschau",
+      "name": "tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/index~rss2.xml",
+      "homepage": "https://www.tagesschau.de/wirtschaft",
+      "language": "de",
+      "role": "backup"
+    },
+    {
+      "id": "orf",
+      "name": "ORF Wirtschaft",
+      "url": "https://rss.orf.at/news.xml",
+      "homepage": "https://orf.at/",
+      "language": "de",
+      "role": "backup",
+      "includeCategories": ["Wirtschaft"]
+    }
+  ]
+}

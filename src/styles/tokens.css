@@ -1,0 +1,108 @@
+@font-face {
+  font-family: "Fira Sans";
+  src: url("../fonts/fira-sans-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fira Sans";
+  src: url("../fonts/fira-sans-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kurszettel";
+  src: url("../fonts/heros-cn-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/*
+ * Vorbild ist der Kurszettel in der Zeitung: Druckfarbe auf kühlem Papier, Linien statt Kästen.
+ * Kugelschreiberblau ist alles, was man antippen kann. Gelb gehört nur der markierten Tagesaktie.
+ */
+:root {
+  color-scheme: light;
+  --paper: #f1f4f4;
+  --raised: #ffffff;
+  --ink: #17232b;
+  --soft: #4a5962;
+  --line: #c3cdd1;
+  --pen: #1f45c4;
+  --pen-wash: #e0e6f7;
+  --on-pen: #ffffff;
+  --gain: #146b3a;
+  --loss: #b4231f;
+  --marker: #ffe45c;
+  --on-marker: #17232b;
+  --bar: #3f6477;
+  --track: #d3dbde;
+  --notice: #fbeecb;
+  --split-1: #146b3a;
+  --split-2: #63ab7f;
+  --split-3: #9aa8af;
+  --split-4: #e2867a;
+  --split-5: #b4231f;
+
+  --text: "Fira Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --head: "Kurszettel", "Helvetica Neue Condensed", "Roboto Condensed", "Arial Narrow", system-ui,
+    sans-serif;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 40px;
+  --edge: 16px;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #172027;
+  --raised: #202b33;
+  --ink: #e9eef0;
+  --soft: #a9b6bd;
+  --line: #3b4a54;
+  --pen: #a3b8ff;
+  --pen-wash: #263455;
+  --on-pen: #172027;
+  --gain: #74cf98;
+  --loss: #ff9c90;
+  --marker: #e8cf45;
+  --on-marker: #17232b;
+  --bar: #8fb3c4;
+  --track: #2f3d46;
+  --notice: #3a3420;
+  --split-1: #2f9a5f;
+  --split-2: #8fd3aa;
+  --split-3: #74848d;
+  --split-4: #f3aea4;
+  --split-5: #d9564a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --paper: #172027;
+    --raised: #202b33;
+    --ink: #e9eef0;
+    --soft: #a9b6bd;
+    --line: #3b4a54;
+    --pen: #a3b8ff;
+    --pen-wash: #263455;
+    --on-pen: #172027;
+    --gain: #74cf98;
+    --loss: #ff9c90;
+    --marker: #e8cf45;
+    --on-marker: #17232b;
+    --bar: #8fb3c4;
+    --track: #2f3d46;
+    --notice: #3a3420;
+    --split-1: #2f9a5f;
+    --split-2: #8fd3aa;
+    --split-3: #74848d;
+    --split-4: #f3aea4;
+    --split-5: #d9564a;
+  }
+}

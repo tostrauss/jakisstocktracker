@@ -1,0 +1,113 @@
+name: Tagesbericht und Webseite
+
+on:
+  schedule:
+    # Krumme Minute, weil zur vollen Stunde sehr viele Läufe warten.
+    - cron: "17 7 * * *"
+      timezone: "Europe/Vienna"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  # Schlägt dieser Job fehl, gilt der ganze Lauf als fehlgeschlagen und GitHub schickt eine Mail.
+  # Die Seite wird trotzdem mit dem letzten Bericht veröffentlicht.
+  daten:
+    name: Bericht erstellen
+    if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+    # Eigene Gruppe, damit ein Push einen wartenden Tageslauf nicht verdrängt.
+    concurrency:
+      group: tagesbericht
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Tageslauf
+        run: npm run daily
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          APP_CODE: ${{ secrets.APP_CODE }}
+          ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
+          EXTRA_INSTRUMENTS: ${{ secrets.EXTRA_INSTRUMENTS }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+      - name: Verschlüsselten Bericht speichern
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git add public/data/latest.enc.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderung."
+            exit 0
+          fi
+          git commit -m "Tagesbericht $(TZ=Europe/Vienna date +%F)"
+          for versuch in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            git pull --rebase origin main
+          done
+          echo "Der Bericht konnte nicht gespeichert werden." >&2
+          exit 1
+
+  bauen:
+    name: Webseite bauen
+    needs: daten
+    # Läuft auch, wenn der Bericht übersprungen wurde oder fehlgeschlagen ist.
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Immer der neueste Stand, damit ein späterer Lauf keinen älteren Bericht zurückholt.
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  veroeffentlichen:
+    name: Webseite veröffentlichen
+    needs: bauen
+    if: ${{ !cancelled() && needs.bauen.result == 'success' }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

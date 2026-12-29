@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "demo": true,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T06:24:00.000Z",
+  "summaryMode": "ki",
+  "marketMood": {
+    "score": 14,
+    "text": "Die erfundene Lage ist leicht positiv. Gute Firmenmeldungen stehen gegen teureres Öl."
+  },
+  "topics": [
+    {
+      "headline": "Musterwerk bekommt einen großen Auftrag",
+      "summary": "Die erfundene Firma Musterwerk soll mehrere Fabriken ausstatten. Sie hebt deshalb ihr Jahresziel etwas an.",
+      "whyItMatters": "Ein großer Auftrag sorgt für planbaren Umsatz. Ob am Ende auch mehr Gewinn bleibt, ist offen.",
+      "sentiment": 55,
+      "newsIds": [
+        "demo-1",
+        "demo-2",
+        "demo-3"
+      ]
+    },
+    {
+      "headline": "Zinsen in Musterland bleiben gleich",
+      "summary": "Die Notenbank des erfundenen Landes ändert den Leitzins nicht.",
+      "whyItMatters": "Gleiche Zinsen machen Kredite nicht teurer. Das hilft vor allem Firmen mit vielen Schulden.",
+      "sentiment": 31,
+      "newsIds": [
+        "demo-4",
+        "demo-5"
+      ]
+    },
+    {
+      "headline": "Testwind verschiebt einen Windpark",
+      "summary": "Ein erfundener Windpark wird später fertig. Die Firma rechnet mit höheren Kosten.",
+      "whyItMatters": "Kleine Firmen treffen Verzögerungen besonders hart, weil sie wenige Projekte haben.",
+      "sentiment": -48,
+      "newsIds": [
+        "demo-6",
+        "demo-7"
+      ]
+    },
+    {
+      "headline": "Beispiel Software wächst weiter",
+      "summary": "Die erfundene Softwarefirma verkauft mehr Programme und plant ein neues Büro.",
+      "whyItMatters": "Bei hoch bewerteten Aktien ist Wachstum schon im Kurs enthalten. Enttäuschungen fallen dann stärker auf.",
+      "sentiment": 27,
+      "newsIds": [
+        "demo-8",
+        "demo-9"
+      ]
+    },
+    {
+      "headline": "Öl wird teurer",
+      "summary": "Der Ölpreis im erfundenen Musterland steigt den dritten Tag.",
+      "whyItMatters": "Teure Energie belastet viele Firmen und Haushalte.",
+      "sentiment": -26,
+      "newsIds": [
+        "demo-13"
+      ]
+    }
+  ],
+  "news": [
+    {
+      "id": "demo-1",
+      "sourceId": "demo-blatt",
+      "sourceName": "Beispielblatt",
+      "title": "Musterwerk AG gewinnt Großauftrag für erfundene Fabriken",
+      "url": "https://example.com/meldung/1",
+      "publishedAt": "2026-12-29T04:24:00.000Z",
+      "language": "de",
+      "sentiment": 62,
+      "isins": [
+        "XX0000000010"
+      ]
+    },
+    {
+      "id": "demo-2",
+      "sourceId": "demo-boerse",
+      "sourceName": "Musterbörse Online",
+      "title": "Musterwerk hebt Jahresziel leicht an",
+      "url": "https://example.com/meldung/2",
+      "publishedAt": "2026-12-29T03:24:00.000Z",
+      "language": "de",
+      "sentiment": 48,
+      "isins": [
+        "XX0000000010"
+      ]
+    },
+    {
+      "id": "demo-3",
+      "sourceId": "demo-markets",
+      "sourceName": "Demo Markets Daily",
+      "title": "Musterwerk shares climb after made-up order",
+      "url": "https://example.com/meldung/3",
+      "publishedAt": "2026-12-29T01:24:00.000Z",
+      "language": "en",
+      "sentiment": 55,
+      "isins": [
+        "XX0000000010"
+      ]
+    },
+    {
+      "id": "demo-4",
+      "sourceId": "demo-blatt",
+      "sourceName": "Beispielblatt",
+      "title": "Notenbank von Musterland lässt Leitzins unverändert",
+      "url": "https://example.com/meldung/4",
+      "publishedAt": "2026-12-29T02:24:00.000Z",
+      "language": "de",
+      "sentiment": 35,
+      "isins": []
+    },
+    {
+      "id": "demo-5",
+      "sourceId": "demo-markets",
+      "sourceName": "Demo Markets Daily",
+      "title": "Example central bank signals steady rates",
+      "url": "https://example.com/meldung/5",
+      "publishedAt": "2026-12-29T00:24:00.000Z",
+      "language": "en",
+      "sentiment": 28,
+      "isins": []
+    },
+    {
+      "id": "demo-6",
+      "sourceId": "demo-boerse",
+      "sourceName": "Musterbörse Online",
+      "title": "Testwind Energie verschiebt Windpark und warnt vor Kosten",
+      "url": "https://example.com/meldung/6",
+      "publishedAt": "2026-12-28T23:24:00.000Z",
+      "language": "de",
+      "sentiment": -52,
+      "isins": [
+        "XX0000000051"
+      ]
+    },
+    {
+      "id": "demo-7",
+      "sourceId": "demo-markets",
+      "sourceName": "Demo Markets Daily",
+      "title": "Testwind falls as fictional wind farm is delayed",
+      "url": "https://example.com/meldung/7",
+      "publishedAt": "2026-12-28T22:24:00.000Z",
+      "language": "en",
+      "sentiment": -44,
+      "isins": [
+        "XX0000000051"
+      ]
+    },
+    {
+      "id": "demo-8",
+      "sourceId": "demo-blatt",
+      "sourceName": "Beispielblatt",
+      "title": "Beispiel Software meldet starkes Wachstum mit Übungsprogrammen",
+      "url": "https://example.com/meldung/8",
+      "publishedAt": "2026-12-28T21:24:00.000Z",
+      "language": "de",
+      "sentiment": 41,
+      "isins": [
+        "XX0000000028"
+      ]
+    },
+    {
+      "id": "demo-9",
+      "sourceId": "demo-boerse",
+      "sourceName": "Musterbörse Online",
+      "title": "Beispiel Software plant neues Büro in Musterstadt",
+      "url": "https://example.com/meldung/9",
+      "publishedAt": "2026-12-28T19:24:00.000Z",
+      "language": "de",
+      "sentiment": 12,
+      "isins": [
+        "XX0000000028"
+      ]
+    },
+    {
+      "id": "demo-10",
+      "sourceId": "demo-blatt",
+      "sourceName": "Beispielblatt",
+      "title": "Platzhalter Handel spürt ruhiges Weihnachtsgeschäft",
+      "url": "https://example.com/meldung/10",
+      "publishedAt": "2026-12-28T17:24:00.000Z",
+      "language": "de",
+      "sentiment": -18,
+      "isins": [
+        "XX0000000069"
+      ]
+    },
+    {
+      "id": "demo-11",
+      "sourceId": "demo-markets",
+      "sourceName": "Demo Markets Daily",
+      "title": "Fiktiva Pharma reports progress in invented trial",
+      "url": "https://example.com/meldung/11",
+      "publishedAt": "2026-12-28T15:24:00.000Z",
+      "language": "en",
+      "sentiment": 22,
+      "isins": [
+        "XX0000000044"
+      ]
+    },
+    {
+      "id": "demo-12",
+      "sourceId": "demo-boerse",
+      "sourceName": "Musterbörse Online",
+      "title": "Probebank erhöht erfundene Dividende",
+      "url": "https://example.com/meldung/12",
+      "publishedAt": "2026-12-28T12:24:00.000Z",
+      "language": "de",
+      "sentiment": 30,
+      "isins": [
+        "XX0000000036"
+      ]
+    },
+    {
+      "id": "demo-13",
+      "sourceId": "demo-blatt",
+      "sourceName": "Beispielblatt",
+      "title": "Ölpreis in Musterland steigt den dritten Tag",
+      "url": "https://example.com/meldung/13",
+      "publishedAt": "2026-12-28T09:24:00.000Z",
+      "language": "de",
+      "sentiment": -26,
+      "isins": []
+    },
+    {
+      "id": "demo-14",
+      "sourceId": "demo-boerse",
+      "sourceName": "Musterbörse Online",
+      "title": "Musterbörse schließt fast unverändert",
+      "url": "https://example.com/meldung/14",
+      "publishedAt": "2026-12-28T06:24:00.000Z",
+      "language": "de",
+      "sentiment": 5,
+      "isins": []
+    },
+    {
+      "id": "demo-15",
+      "sourceId": "demo-blatt",
+      "sourceName": "Beispielblatt",
+      "title": "Verbraucher in Musterland sind etwas zuversichtlicher",
+      "url": "https://example.com/meldung/15",
+      "publishedAt": "2026-12-28T02:24:00.000Z",
+      "language": "de",
+      "sentiment": 9,
+      "isins": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "demo-blatt",
+      "name": "Beispielblatt",
+      "url": "https://example.com/blatt",
+      "ok": true,
+      "itemCount": 6,
+      "error": null
+    },
+    {
+      "id": "demo-boerse",
+      "name": "Musterbörse Online",
+      "url": "https://example.com/boerse",
+      "ok": true,
+      "itemCount": 5,
+      "error": null
+    },
+    {
+      "id": "demo-markets",
+      "name": "Demo Markets Daily",
+      "url": "https://example.com/markets",
+      "ok": true,
+      "itemCount": 4,
+      "error": null
+    }
+  ],
+  "pick": {
+    "isin": "XX0000000010",
+    "symbol": "MUWK",
+    "name": "Musterwerk AG",
+    "groups": [
+      "core",
+      "dividend"
+    ],
+    "sector": "Industrie",
+    "country": "Musterland",
+    "total": 70,
+    "parts": [
+      {
+        "key": "news",
+        "label": "Nachrichten",
+        "value": 67,
+        "weight": 30,
+        "explanation": "3 Schlagzeilen aus den letzten 7 Tagen, Stimmung +55 auf der Skala von -100 bis +100."
+      },
+      {
+        "key": "analysts",
+        "label": "Analysten",
+        "value": 77,
+        "weight": 25,
+        "explanation": "20 von 26 Analysten bewerten die Aktie positiv, Konsens +54 von 100."
+      },
+      {
+        "key": "trend",
+        "label": "Kurstrend",
+        "value": 77,
+        "weight": 25,
+        "explanation": "Kurs +14,2 % in 13 Wochen, +27,5 % in 52 Wochen, 8,1 Prozentpunkte besser als der S&P 500 in 13 Wochen."
+      },
+      {
+        "key": "fundamentals",
+        "label": "Firmenzahlen",
+        "value": 68,
+        "weight": 20,
+        "explanation": "Kurs-Gewinn-Verhältnis 18,4, Nettomarge 12,3 %, Eigenkapitalrendite 19,6 %, Umsatz +9,4 % zum Vorjahr, Dividendenrendite 2,9 %."
+      }
+    ],
+    "riskPenalty": 2,
+    "risk": "mittel",
+    "priceEur": 84.2,
+    "priceAsOf": "2026-12-28",
+    "signal": "stark",
+    "pros": [
+      "Die Stimmung in 3 Schlagzeilen der letzten 7 Tage ist überwiegend positiv.",
+      "20 von 26 Analysten bewerten die Aktie positiv.",
+      "Der Kurs steht 14,2 % höher als vor 13 Wochen.",
+      "Der Umsatz ist im Jahresvergleich um 9,4 % gewachsen."
+    ],
+    "cons": [
+      "Die Aktie schwankt stärker als der Gesamtmarkt (Beta 1,34)."
+    ],
+    "analyst": {
+      "strongBuy": 9,
+      "buy": 11,
+      "hold": 5,
+      "sell": 1,
+      "strongSell": 0,
+      "total": 26,
+      "consensus": 54,
+      "period": "2026-12-01"
+    },
+    "newsIds": [
+      "demo-1",
+      "demo-2",
+      "demo-3"
+    ],
+    "metrics": {
+      "marketCapEurBn": 18.4,
+      "peRatio": 18.4,
+      "dividendYieldPct": 2.9,
+      "return13WeekPct": 14.2,
+      "return52WeekPct": 27.5,
+      "beta": 1.34
+    }
+  },
+  "runnersUp": [
+    {
+      "isin": "XX0000000036",
+      "symbol": "PRBK",
+      "name": "Probebank Holding",
+      "groups": [
+        "core",
+        "dividend"
+      ],
+      "sector": "Finanzen",
+      "country": "Musterland",
+      "total": 63,
+      "parts": [
+        {
+          "key": "news",
+          "label": "Nachrichten",
+          "value": 55,
+          "weight": 30,
+          "explanation": "1 Schlagzeile aus den letzten 7 Tagen, Stimmung +30 auf der Skala von -100 bis +100."
+        },
+        {
+          "key": "analysts",
+          "label": "Analysten",
+          "value": 64,
+          "weight": 25,
+          "explanation": "14 von 26 Analysten bewerten die Aktie positiv, Konsens +27 von 100."
+        },
+        {
+          "key": "trend",
+          "label": "Kurstrend",
+          "value": 64,
+          "weight": 25,
+          "explanation": "Kurs +6,3 % in 13 Wochen, +18,4 % in 52 Wochen, 0,4 Prozentpunkte besser als der S&P 500 in 13 Wochen."
+        },
+        {
+          "key": "fundamentals",
+          "label": "Firmenzahlen",
+          "value": 70,
+          "weight": 20,
+          "explanation": "Kurs-Gewinn-Verhältnis 9,2, Nettomarge 22,5 %, Eigenkapitalrendite 12,7 %, Umsatz +4,1 % zum Vorjahr, Dividendenrendite 4,8 %."
+        }
+      ],
+      "riskPenalty": 0,
+      "risk": "niedrig"
+    },
+    {
+      "isin": "XX0000000028",
+      "symbol": "BSPL",
+      "name": "Beispiel Software SE",
+      "groups": [
+        "tech"
+      ],
+      "sector": "Technologie",
+      "country": "Musterland",
+      "total": 63,
+      "parts": [
+        {
+          "key": "news",
+          "label": "Nachrichten",
+          "value": 57,
+          "weight": 30,
+          "explanation": "2 Schlagzeilen aus den letzten 7 Tagen, Stimmung +27 auf der Skala von -100 bis +100."
+        },
+        {
+          "key": "analysts",
+          "label": "Analysten",
+          "value": 77,
+          "weight": 25,
+          "explanation": "21 von 29 Analysten bewerten die Aktie positiv, Konsens +53 von 100."
+        },
+        {
+          "key": "trend",
+          "label": "Kurstrend",
+          "value": 67,
+          "weight": 25,
+          "explanation": "Kurs +9,8 % in 13 Wochen, +31,2 % in 52 Wochen, 3,7 Prozentpunkte besser als der S&P 500 in 13 Wochen."
+        },
+        {
+          "key": "fundamentals",
+          "label": "Firmenzahlen",
+          "value": 71,
+          "weight": 20,
+          "explanation": "Kurs-Gewinn-Verhältnis 41,7, Nettomarge 21,8 %, Eigenkapitalrendite 24,1 %, Umsatz +17,6 % zum Vorjahr."
+        }
+      ],
+      "riskPenalty": 4,
+      "risk": "mittel"
+    },
+    {
+      "isin": "XX0000000044",
+      "symbol": "FIKT",
+      "name": "Fiktiva Pharma",
+      "groups": [
+        "core"
+      ],
+      "sector": "Gesundheit",
+      "country": "Musterland",
+      "total": 61,
+      "parts": [
+        {
+          "key": "news",
+          "label": "Nachrichten",
+          "value": 54,
+          "weight": 30,
+          "explanation": "1 Schlagzeile aus den letzten 7 Tagen, Stimmung +22 auf der Skala von -100 bis +100."
+        },
+        {
+          "key": "analysts",
+          "label": "Analysten",
+          "value": 72,
+          "weight": 25,
+          "explanation": "14 von 22 Analysten bewerten die Aktie positiv, Konsens +43 von 100."
+        },
+        {
+          "key": "trend",
+          "label": "Kurstrend",
+          "value": 53,
+          "weight": 25,
+          "explanation": "Kurs +2,1 % in 13 Wochen, +8,3 % in 52 Wochen, 3,6 Prozentpunkte schlechter als der S&P 500 in 13 Wochen."
+        },
+        {
+          "key": "fundamentals",
+          "label": "Firmenzahlen",
+          "value": 69,
+          "weight": 20,
+          "explanation": "Kurs-Gewinn-Verhältnis 22,6, Nettomarge 18,9 %, Eigenkapitalrendite 21,3 %, Umsatz +6,2 % zum Vorjahr."
+        }
+      ],
+      "riskPenalty": 0,
+      "risk": "niedrig"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "isin": "XX0000000010",
+      "symbol": "MUWK",
+      "name": "Musterwerk AG",
+      "signal": "stark",
+      "total": 70,
+      "priceEurAtPick": 84.2,
+      "benchmarkEurAtPick": 579.6,
+      "latestPriceEur": 84.2,
+      "latestBenchmarkEur": 579.6
+    },
+    {
+      "date": "2026-12-28",
+      "isin": "XX0000000036",
+      "symbol": "PRBK",
+      "name": "Probebank Holding",
+      "signal": "mittel",
+      "total": 63,
+      "priceEurAtPick": 31.3,
+      "benchmarkEurAtPick": 578.2,
+      "latestPriceEur": 31.4,
+      "latestBenchmarkEur": 579.6
+    },
+    {
+      "date": "2026-12-25",
+      "isin": "XX0000000028",
+      "symbol": "BSPL",
+      "name": "Beispiel Software SE",
+      "signal": "mittel",
+      "total": 68,
+      "priceEurAtPick": 145.9,
+      "benchmarkEurAtPick": 576.9,
+      "latestPriceEur": 142.75,
+      "latestBenchmarkEur": 579.6
+    },
+    {
+      "date": "2026-12-24",
+      "isin": "XX0000000044",
+      "symbol": "FIKT",
+      "name": "Fiktiva Pharma",
+      "signal": "mittel",
+      "total": 58,
+      "priceEurAtPick": 66.8,
+      "benchmarkEurAtPick": 575.1,
+      "latestPriceEur": 67.9,
+      "latestBenchmarkEur": 579.6
+    },
+    {
+      "date": "2026-12-23",
+      "isin": "XX0000000069",
+      "symbol": "PLTZ",
+      "name": "Platzhalter Handel",
+      "signal": "schwach",
+      "total": 52,
+      "priceEurAtPick": 54.6,
+      "benchmarkEurAtPick": 577.4,
+      "latestPriceEur": 53.1,
+      "latestBenchmarkEur": 579.6
+    },
+    {
+      "date": "2026-12-22",
+      "isin": "XX0000000051",
+      "symbol": "TSTE",
+      "name": "Testwind Energie",
+      "signal": "mittel",
+      "total": 56,
+      "priceEurAtPick": 14.1,
+      "benchmarkEurAtPick": 571.8,
+      "latestPriceEur": 12.35,
+      "latestBenchmarkEur": 579.6
+    },
+    {
+      "date": "2026-12-21",
+      "isin": "XX0000001059",
+      "symbol": "ATRP",
+      "name": "Attrappen Logistik",
+      "signal": "stark",
+      "total": 71,
+      "priceEurAtPick": 38.2,
+      "benchmarkEurAtPick": 569.5,
+      "latestPriceEur": 41.05,
+      "latestBenchmarkEur": 579.6
+    },
+    {
+      "date": "2026-12-18",
+      "isin": "XX0000001067",
+      "symbol": "SCHN",
+      "name": "Scheinwerk Medien",
+      "signal": "mittel",
+      "total": 60,
+      "priceEurAtPick": 22.4,
+      "benchmarkEurAtPick": 566.3,
+      "latestPriceEur": 22.1,
+      "latestBenchmarkEur": 579.6
+    },
+    {
+      "date": "2026-12-17",
+      "isin": "XX0000001075",
+      "symbol": "ERFD",
+      "name": "Erfunda Chemie",
+      "signal": "mittel",
+      "total": 57,
+      "priceEurAtPick": 91.5,
+      "benchmarkEurAtPick": 568.7,
+      "latestPriceEur": 95.3,
+      "latestBenchmarkEur": 579.6
+    },
+    {
+      "date": "2026-12-16",
+      "isin": "XX0000001083",
+      "symbol": "UEBG",
+      "name": "Übungsbau AG",
+      "signal": "stark",
+      "total": 72,
+      "priceEurAtPick": 47.8,
+      "benchmarkEurAtPick": 563.9,
+      "latestPriceEur": 52.6,
+      "latestBenchmarkEur": 579.6
+    },
+    {
+      "date": "2026-12-15",
+      "isin": "XX0000001091",
+      "symbol": "NIRG",
+      "name": "Nirgendwo Reisen",
+      "signal": "mittel",
+      "total": 55,
+      "priceEurAtPick": 18.9,
+      "benchmarkEurAtPick": 561.2,
+      "latestPriceEur": 17.2,
+      "latestBenchmarkEur": 579.6
+    },
+    {
+      "date": "2026-12-14",
+      "isin": "XX0000001109",
+      "symbol": "PHAN",
+      "name": "Phantasia Lebensmittel",
+      "signal": "mittel",
+      "total": 59,
+      "priceEurAtPick": 64.1,
+      "benchmarkEurAtPick": 564.8,
+      "latestPriceEur": 66.7,
+      "latestBenchmarkEur": 579.6
+    }
+  ],
+  "quotes": {
+    "XX0000000010": {
+      "isin": "XX0000000010",
+      "symbol": "MUWK",
+      "name": "Musterwerk AG",
+      "priceEur": 84.2,
+      "changePct": 1.4,
+      "asOf": "2026-12-28",
+      "source": "finnhub",
+      "analyst": {
+        "strongBuy": 9,
+        "buy": 11,
+        "hold": 5,
+        "sell": 1,
+        "strongSell": 0,
+        "total": 26,
+        "consensus": 54,
+        "period": "2026-12-01"
+      },
+      "sector": "Industrie",
+      "country": "Musterland",
+      "risk": "mittel",
+      "score": 70
+    },
+    "XX0000000028": {
+      "isin": "XX0000000028",
+      "symbol": "BSPL",
+      "name": "Beispiel Software SE",
+      "priceEur": 142.75,
+      "changePct": -0.8,
+      "asOf": "2026-12-28",
+      "source": "finnhub",
+      "analyst": {
+        "strongBuy": 12,
+        "buy": 9,
+        "hold": 6,
+        "sell": 2,
+        "strongSell": 0,
+        "total": 29,
+        "consensus": 53,
+        "period": "2026-12-01"
+      },
+      "sector": "Technologie",
+      "country": "Musterland",
+      "risk": "mittel",
+      "score": 63
+    },
+    "XX0000000036": {
+      "isin": "XX0000000036",
+      "symbol": "PRBK",
+      "name": "Probebank Holding",
+      "priceEur": 31.4,
+      "changePct": 0.3,
+      "asOf": "2026-12-28",
+      "source": "finnhub",
+      "analyst": {
+        "strongBuy": 4,
+        "buy": 10,
+        "hold": 9,
+        "sell": 2,
+        "strongSell": 1,
+        "total": 26,
+        "consensus": 27,
+        "period": "2026-12-01"
+      },
+      "sector": "Finanzen",
+      "country": "Musterland",
+      "risk": "niedrig",
+      "score": 63
+    },
+    "XX0000000044": {
+      "isin": "XX0000000044",
+      "symbol": "FIKT",
+      "name": "Fiktiva Pharma",
+      "priceEur": 67.9,
+      "changePct": 0.6,
+      "asOf": "2026-12-28",
+      "source": "finnhub",
+      "analyst": {
+        "strongBuy": 6,
+        "buy": 8,
+        "hold": 7,
+        "sell": 1,
+        "strongSell": 0,
+        "total": 22,
+        "consensus": 43,
+        "period": "2026-12-01"
+      },
+      "sector": "Gesundheit",
+      "country": "Musterland",
+      "risk": "niedrig",
+      "score": 61
+    },
+    "XX0000000051": {
+      "isin": "XX0000000051",
+      "symbol": "TSTE",
+      "name": "Testwind Energie",
+      "priceEur": 12.35,
+      "changePct": -5.2,
+      "asOf": "2026-12-28",
+      "source": "finnhub",
+      "analyst": {
+        "strongBuy": 2,
+        "buy": 1,
+        "hold": 1,
+        "sell": 0,
+        "strongSell": 0,
+        "total": 4,
+        "consensus": 63,
+        "period": "2026-12-01"
+      },
+      "sector": "Energie",
+      "country": "Musterland",
+      "risk": "hoch",
+      "score": 32
+    },
+    "XX0000000069": {
+      "isin": "XX0000000069",
+      "symbol": "PLTZ",
+      "name": "Platzhalter Handel",
+      "priceEur": 53.1,
+      "changePct": -0.2,
+      "asOf": "2026-12-28",
+      "source": "finnhub",
+      "analyst": {
+        "strongBuy": 3,
+        "buy": 5,
+        "hold": 12,
+        "sell": 4,
+        "strongSell": 1,
+        "total": 25,
+        "consensus": 10,
+        "period": "2026-12-01"
+      },
+      "sector": "Zyklischer Konsum",
+      "country": "Musterland",
+      "risk": "niedrig",
+      "score": 47
+    }
+  },
+  "fx": {
+    "usdPerEur": 1.1,
+    "asOf": "2026-12-28"
+  },
+  "warnings": [
+    "Das sind Beispieldaten. Alle Firmen, Kurse und Meldungen sind erfunden."
+  ]
+}

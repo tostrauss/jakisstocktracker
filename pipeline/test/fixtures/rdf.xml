@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://purl.org/rss/1.0/">
+  <channel rdf:about="https://example.org/">
+    <title>Testfeed RDF</title>
+    <link>https://example.org/</link>
+  </channel>
+  <item rdf:about="https://example.org/stories/1/">
+    <title>Leitzins bleibt unver&#228;ndert</title>
+    <link>https://example.org/stories/1/</link>
+    <dc:subject>Wirtschaft</dc:subject>
+    <dc:date>2026-12-28T20:15:00+01:00</dc:date>
+  </item>
+  <item rdf:about="https://example.org/stories/2/">
+    <title>Skirennen abgesagt</title>
+    <link>https://example.org/stories/2/</link>
+    <dc:subject>Sport</dc:subject>
+    <dc:date>2026-12-28T20:20:00+01:00</dc:date>
+  </item>
+  <item rdf:about="https://example.org/stories/3/">
+    <title>Industrie meldet mehr Aufträge</title>
+    <dc:subject>Wirtschaft</dc:subject>
+    <dc:date>2026-12-29T06:00:00+01:00</dc:date>
+  </item>
+</rdf:RDF>
